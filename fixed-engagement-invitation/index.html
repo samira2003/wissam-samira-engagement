@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>حفل خطوبة سميرة و وسام</title>
+  <meta name="description"
+    content="دعوة لحضور حفل خطوبة سميرة و وسام — الأحد 2 أغسطس 2026، الساعة الثامنة مساءً، قاعة القلعة." />
+  <meta name="theme-color" content="#FAF7F2" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .loader-monogram,
+    .footer-mono {
+      direction: ltr;
+      font-family: "Cinzel Decorative", Georgia, serif;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============ LOADER ============ -->
+  <div class="loader" id="loader" role="status" aria-label="جارٍ التحضير">
+    <div class="loader-inner">
+      <div class="loader-ring" aria-hidden="true"></div>
+      <div class="loader-petals" aria-hidden="true"></div>
+      <div class="loader-monogram">
+        <span class="mono-letter" lang="en">S</span>
+        <span class="mono-heart">&amp;</span>
+        <span class="mono-letter" lang="en">W</span>
+      </div>
+      <p class="loader-text">تُفتح أبواب القصر…</p>
+    </div>
+  </div>
+
+  <!-- ============ AMBIENT PARTICLES ============ -->
+  <canvas id="fx" class="fx-canvas" aria-hidden="true"></canvas>
+  <div class="sky-glow" aria-hidden="true"></div>
+
+  <!-- ============ GATE SCENE ============ -->
+  <section class="gate-scene" id="gateScene" aria-label="البوابة الملكية">
+    <div class="gate-palace" aria-hidden="true"></div>
+    <div class="gate-stage" id="gateStage">
+      <div class="gate-door gate-door--right" aria-hidden="true"></div>
+      <div class="gate-door gate-door--left" aria-hidden="true"></div>
+      <div class="gate-seam" aria-hidden="true"></div>
+    </div>
+    <div class="gate-clouds" aria-hidden="true"></div>
+    <div class="gate-cta" id="gateCta">
+      <span class="gate-cta__orn" aria-hidden="true">✦</span>
+      <button class="royal-btn royal-btn--lg" id="openGateBtn" type="button">اضغط لدخول القصر</button>
+      <p class="gate-hint">دعوة خاصة بمناسبة خطوبة سميرة و وسام</p>
+      <button class="skip-btn" id="skipBtn" type="button">تخطي المقدمة</button>
+    </div>
+    <div class="gate-white" id="gateWhite" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ MAIN ============ -->
+  <main class="site" id="site" hidden>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-clouds" aria-hidden="true"></div>
+
+      <div class="hero-content reveal" data-reveal="scale">
+        <div class="frame">
+          <span class="frame__corner frame__corner--tr" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--tl" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--br" aria-hidden="true"></span>
+          <span class="frame__corner frame__corner--bl" aria-hidden="true"></span>
+
+          <p class="kicker">حفل خطوبة</p>
+          <div class="divider" aria-hidden="true"><span>✦</span></div>
+
+          <h1 class="names">
+            <span class="name">سميرة</span>
+            <span class="amp" aria-hidden="true">
+              <svg viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="1.4">
+                <circle cx="25" cy="20" r="12" />
+                <circle cx="39" cy="20" r="12" />
+              </svg>
+              <em>&</em>
+            </span>
+            <span class="name">وسام</span>
+          </h1>
+
+          <div class="divider divider--wide" aria-hidden="true"><span>❖</span></div>
+          <p class="hero-date"><span>الأحد</span><span class="dot" aria-hidden="true">✦</span><span>2 أغسطس
+              2026</span><span class="dot" aria-hidden="true">✦</span><span>الثامنة مساءً</span></p>
+          <p class="hero-venue">قاعة القلعة</p>
+        </div>
+        <img class="hero-flower hero-flower--r" src="assets/images/floral-corner.png" alt="" aria-hidden="true" />
+        <img class="hero-flower hero-flower--l" src="assets/images/floral-corner.png" alt="" aria-hidden="true" />
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true"><span></span>انزل برفق</div>
+    </section>
+
+    <!-- PARENTS -->
+    <!-- ============ INVITATION & PARENTS ============ -->
+    <section class="section" id="parents" aria-labelledby="parentsTitle">
+      <div class="panel reveal" data-reveal="up">
+
+        <div class="panel__ornament" aria-hidden="true">✦ ❖ ✦</div>
+
+        <h2 class="section-title" id="parentsTitle">
+          بسم الله الرحمن الرحيم
+        </h2>
+
+        <p class="ayah">
+          ﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا
+          لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً﴾
+        </p>
+
+        <p class="message-text">
+          بقلوبٍ ملؤها المحبة والفرح،
+        </p>
+
+        <div class="parents reveal" data-reveal="up">
+          <div class="parent">
+            <p class="parent__name">السيد يزيد عبد القادر</p>
+
+          </div>
+
+          <div class="parents__sep" aria-hidden="true">
+            <span>❖</span>
+          </div>
+
+          <div class="parent">
+            <p class="parent__name">السيد منتصر صوالحة</p>
+          </div>
+        </div>
+
+        <p class="parents__line reveal" data-reveal="up">
+          يتشرفان بدعوتكم لمشاركتنا أجمل لحظات العمر،
+          <br />
+          وحضور حفل خطوبة أبنائهما
+        </p>
+
+        <p class="parents__couple reveal" data-reveal="up">
+          سميرة & وسام
+        </p>
+
+        <p class="message-text reveal" data-reveal="up">
+          ليكتمل الفرح بحضوركم،
+          <br />
+          وتبقى هذه الليلة ذكرى جميلة لا تُنسى.
+        </p>
+
+        <p class="message-text reveal" data-reveal="up">
+          وجودكم بيننا يزيد فرحتنا بهجةً وسرورًا.
+        </p>
+
+        <div class="panel__ornament" aria-hidden="true">✦ ❖ ✦</div>
+
+      </div>
+    </section>
+
+    <!-- DETAILS TIMELINE -->
+    <section class="section" id="details" aria-labelledby="detailsTitle">
+      <h2 class="section-title reveal" data-reveal="up" id="detailsTitle">تفاصيل الليلة</h2>
+      <ol class="timeline">
+        <li class="tl-item reveal" data-reveal="up">
+          <span class="tl-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1">
+              <path d="M12 3l1.6 3.4L17 7.6l-2.6 2.5.7 3.6L12 12l-3.1 1.7.7-3.6L7 7.6l3.4-1.2z" />
+            </svg>
+          </span>
+          <div class="tl-body">
+            <h3>المناسبة</h3>
+            <p>حفل الخطوبة</p>
+          </div>
+        </li>
+        <li class="tl-item reveal" data-reveal="up">
+          <span class="tl-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1">
+              <rect x="3" y="5" width="18" height="16" rx="3" />
+              <path d="M8 3v4M16 3v4M3 10h18" />
+            </svg>
+          </span>
+          <div class="tl-body">
+            <h3>اليوم والتاريخ</h3>
+            <p>الأحد</p>
+            <p>2 أغسطس 2026</p>
+          </div>
+        </li>
+        <li class="tl-item reveal" data-reveal="up">
+          <span class="tl-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 2" />
+            </svg>
+          </span>
+          <div class="tl-body">
+            <h3>الوقت</h3>
+            <p>الساعة الثامنة مساءً</p>
+            <p class="tl-num">20:00</p>
+          </div>
+        </li>
+        <li class="tl-item reveal" data-reveal="up">
+          <span class="tl-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1">
+              <path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+          </span>
+          <div class="tl-body">
+            <h3>المكان</h3>
+            <p>قاعة القلعة</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="section" id="countdown-section" aria-labelledby="cdTitle">
+      <h2 class="section-title reveal" data-reveal="up" id="cdTitle">حتى تكتمل الفرحة</h2>
+      <div class="countdown reveal" data-reveal="up" id="countdown">
+        <div class="cd-unit">
+          <div class="cd-num" id="cdDays">00</div>
+          <div class="cd-label">الأيام</div>
+        </div>
+        <div class="cd-unit">
+          <div class="cd-num" id="cdHours">00</div>
+          <div class="cd-label">الساعات</div>
+        </div>
+        <div class="cd-unit">
+          <div class="cd-num" id="cdMins">00</div>
+          <div class="cd-label">الدقائق</div>
+        </div>
+        <div class="cd-unit">
+          <div class="cd-num" id="cdSecs">00</div>
+          <div class="cd-label">الثواني</div>
+        </div>
+      </div>
+      <p class="countdown-done" id="cdDone" hidden>حان موعد فرحتنا 🤍</p>
+      <p class="countdown-note reveal" data-reveal="up">2 أغسطس 2026 — الساعة الثامنة مساءً</p>
+    </section>
+
+    <!-- MAP -->
+    <section class="section" id="map" aria-labelledby="mapTitle">
+      <h2 class="section-title reveal" data-reveal="up" id="mapTitle">موقع الحفل</h2>
+      <div class="map-card reveal" data-reveal="scale">
+        <img class="map-flower map-flower--tr" src="assets/images/floral-corner.png" alt="" aria-hidden="true" />
+        <img class="map-flower map-flower--bl" src="assets/images/floral-corner.png" alt="" aria-hidden="true" />
+        <p class="map-label">قاعة القلعة</p>
+        <div class="map-card__inner">
+          <iframe title="خريطة موقع قاعة القلعة"
+            src="https://www.google.com/maps?q=32.2468148,35.0040649&hl=ar&z=17&output=embed" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+        <a class="royal-btn"
+          href="https://www.google.com/maps/place/%D8%A7%D9%84%D9%82%D9%84%D8%B9%D9%87+%D7%90%D7%95%D7%9C%D7%9D+%D7%90%D7%A7%D7%9C%D7%A2%D7%94%E2%80%AD/@32.2468148,35.0062536,17z/data=!3m1!4b1!4m6!3m5!1s0x151d3d6f14ccd803:0xde4ea3ab656fec47!8m2!3d32.2468148!4d35.0040649!16s%2Fg%2F11b6vg7dc6?entry=ttu&g_ep=EgoyMDI2MDcyMi4wIKXMDSoASAFQAw%3D%3D"
+          target="_blank" rel="noopener noreferrer">
+          فتح الموقع في خرائط Google
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-mono" lang="en" aria-hidden="true">S &amp; W</div>
+      <p>بكل الحب ننتظركم 🤍</p>
+    </footer>
+  </main>
+
+  <!-- ============ MUSIC PLAYER ============ -->
+  <div class="player" id="player" hidden>
+    <button class="player__btn" id="playBtn" type="button" aria-label="تشغيل الموسيقى">
+      <svg class="ico ico-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M8 5v14l11-7z" />
+      </svg>
+      <svg class="ico ico-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M7 5h4v14H7zM13 5h4v14h-4z" />
+      </svg>
+    </button>
+    <div class="player__meta">
+      <span class="player__title">ستين دقيقة حياة – أصالة</span>
+      <label class="player__vol">
+        <span class="sr-only">مستوى الصوت</span>
+        <input type="range" id="volume" min="0" max="100" value="55" aria-label="مستوى الصوت" />
+      </label>
+    </div>
+    <audio id="backgroundMusic" preload="auto" loop>
+      <source src="assets/audio/theme.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+  <p class="audio-error" id="audioError" role="alert" hidden>تعذّر تشغيل الموسيقى. يرجى إضافة ملف theme.mp3 داخل
+    assets/audio.</p>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
