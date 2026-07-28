@@ -528,3 +528,9 @@ img{ max-width:100%; display:block; }
   }
   .reveal{ opacity:1; transform:none; }
 }
+
+/* إخفاء واجهة الموسيقى فقط */
+.player,
+.audio-error {
+  display: none !important;
+}
